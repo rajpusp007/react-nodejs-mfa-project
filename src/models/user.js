@@ -25,6 +25,6 @@ const userSchema = new mongoose.Schema({
 
 
 );
-
+//TODO: make it more functional
 const User = mongoose.model("User", userSchema);
 export default  User;
